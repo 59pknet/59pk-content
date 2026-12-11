@@ -10,7 +10,7 @@ canonical: https://www.59pk.net/279.html
 
 全部软件都走，改系统设置。只想浏览器走，用浏览器插件。只想某个程序走，用客户端。写代码的，直接在代码里配。范围定下来，后面就是照着点几下。
 
-![先定范围，再动手](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119093245469.webp/59pk)
+![先定范围，再动手](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119093245469.webp/59pk?v=2)
 
 ## 先把四样东西准备好
 

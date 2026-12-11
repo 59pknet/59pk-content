@@ -14,41 +14,41 @@ Shadowrocket，大家叫它小火箭，是 iPhone、iPad 上常用的代理客�
 
 装好 Shadowrocket，打开就是主界面：顶部显示”未连接”，下面是”全局路由””连通性测试”和”本地节点”。
 
-![Shadowrocket 主界面：顶部显示"未连接"，下面是全局路由、连通性测试和本地节点](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141707867.webp/59pk)
+![Shadowrocket 主界面：顶部显示"未连接"，下面是全局路由、连通性测试和本地节点](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141707867.webp/59pk?v=2)
 
 ## 2. 手动加一条节点，地址和端口必填
 
 点右上角的”+”，进添加节点页。
 
-![点右上角的"+"，添加一条新代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141710334.webp/59pk)
+![点右上角的"+"，添加一条新代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141710334.webp/59pk?v=2)
 
 表单里先选类型。Socks5、HTTP、Shadowsocks 都在列表里，选哪一个要看你这条线路是什么协议，先跟线路对上，别随手选。
 
-![添加节点表单：类型选协议，地址和端口必填，账号密码可填](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141716200.webp/59pk)
+![添加节点表单：类型选协议，地址和端口必填，账号密码可填](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141716200.webp/59pk?v=2)
 
 地址和端口是必填的，按线路提供的填，别自己改。账号和密码是可选的，有的线路要、有的不要，按你那条线路的要求来。算法和插件保持默认的 auto 和 none 就行，不用动。
 
 填完点右上角的”保存”。
 
-![填完点右上角"保存"，节点就进列表了](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141722998.webp/59pk)
+![填完点右上角"保存"，节点就进列表了](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141722998.webp/59pk?v=2)
 
 ## 3. 全局路由先选”代理”，再点节点
 
 节点加进去了，先别急着开开关，先去”全局路由”把模式定下来。
 
-![点"全局路由"，进模式设置](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141728272.webp/59pk)
+![点"全局路由"，进模式设置](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141728272.webp/59pk?v=2)
 
 全局路由有三个选项：配置、代理、直连。”配置”是按规则分流，哪些走代理、哪些直连由配置文件说了算；”代理”是全局代理，所有请求都走代理；”直连”是什么都不代理。第一次用选”代理”最直观，全走代理，验证也最容易，等用熟了再切回”配置”按规则分流。
 
-![全局路由选"代理"，全部流量都走代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141732121.webp/59pk)
+![全局路由选"代理"，全部流量都走代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141732121.webp/59pk?v=2)
 
 回到首页，在”本地节点”里点一下刚加的那条节点，出现橙色圆圈表示已选中。
 
-![在本地节点里点一下要用的节点，出现橙色圆圈表示已选中](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141738721.webp/59pk)
+![在本地节点里点一下要用的节点，出现橙色圆圈表示已选中](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141738721.webp/59pk?v=2)
 
 最后开右上角的开关。第一次连接时系统会弹 VPN 授权，点允许。顶部状态栏出现 VPN 标识，就是连上了。
 
-![开右上角的开关，顶部出现 VPN 标识就是连上了](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141745298.webp/59pk)
+![开右上角的开关，顶部出现 VPN 标识就是连上了](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119141745298.webp/59pk?v=2)
 
 ## 4. 订阅链接，不用一条一条填
 

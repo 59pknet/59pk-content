@@ -16,7 +16,7 @@ canonical: https://www.59pk.net/229.html
 
 一句话区分：内网固定是让家里设备之间互相找得到；出口固定是让外网每次都找到同一个你。模拟器多开的时候，一个窗口绑一个固定 IP，用的就是内网固定这套思路，[老鱼加速器的单窗口单 IP 就是这么配的](https://www.59pk.net/135.html)。
 
-![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118093633843.webp/59pk)
+![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118093633843.webp/59pk?v=2)
 
 ## 内网固定，首选路由器里做地址保留
 

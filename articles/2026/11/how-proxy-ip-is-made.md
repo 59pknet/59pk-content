@@ -14,7 +14,7 @@ canonical: https://www.59pk.net/273.html
 
 打个比方，代理服务器就是一个专属信件中转站。你把所有对外信件都交到中转站，中转站用自己的统一地址替你投递，对方的回信也先到中转站，再精准转交回你手里。地址隐藏，就是这么来的。客户端怎么把请求交给代理？装在电脑上的客户端就是干这个的，像 [SSTap](https://www.59pk.net/183.html) 这类走 SOCKS5 的客户端，或者[Proxifier](https://www.59pk.net/242.html)，没有代理设置的程序也能通过它把流量交给代理。
 
-![一次请求的两条路](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119090011203.webp/59pk)
+![一次请求的两条路](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119090011203.webp/59pk?v=2)
 
 ## IP 从哪里来：三条正规路，三条灰色路
 

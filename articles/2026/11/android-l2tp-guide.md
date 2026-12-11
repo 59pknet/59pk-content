@@ -14,20 +14,20 @@ canonical: https://www.59pk.net/342.html
 
 有两条路。打开手机”设置”，进”更多设置”，里面有”VPN”。或者在设置顶部的搜索框里输入”VPN”，直接搜出来。不同机型路径可能略有差异，基本操作逻辑一致。
 
-![安卓手机设置页：顶部搜索框搜"VPN"，或进"更多设置"找 VPN](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132353981.webp/59pk)
-![安卓手机"更多设置"列表：点"VPN"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132359958.webp/59pk)
+![安卓手机设置页：顶部搜索框搜"VPN"，或进"更多设置"找 VPN](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132353981.webp/59pk?v=2)
+![安卓手机"更多设置"列表：点"VPN"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132359958.webp/59pk?v=2)
 
 ## 二、点添加 VPN 网络，出来六项表单
 
 点进 VPN 设置页，点”添加 VPN 网络”，有的机型是右上角一个”+”。出来一个表单，就是下面要填的六项。
 
-![安卓手机 VPN 设置页：点"添加 VPN 网络"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132402709.webp/59pk)
+![安卓手机 VPN 设置页：点"添加 VPN 网络"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132402709.webp/59pk?v=2)
 
 ## 三、六项里最容易错的，是地址和预共享密钥
 
 表单要填的六项，先看这张图，再一个一个填。
 
-![添加 VPN 网络，要填的 6 项：类型、名称、服务器地址、IPSec 预共享密钥、用户名、密码](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132410867.webp/59pk)
+![添加 VPN 网络，要填的 6 项：类型、名称、服务器地址、IPSec 预共享密钥、用户名、密码](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132410867.webp/59pk?v=2)
 
 类型选”L2TP/IPSec PSK”。名称自己起，比如”我的VPN”，好认就行。服务器地址填线路的 IP 或域名，注意只填地址，不填端口，端口由协议固定，写成”地址:端口”的样子反而连不上。IPSec 预共享密钥填平台给的共享密钥，区分大小写，前后不能有空格，粘贴的时候建议先粘到记事本里，看一眼首尾有没有空白、换行有没有截断，字母 O 和数字 0、小写 l 和数字 1 别认错。用户名和密码填线路专用账号密码，不是平台官网登录用的手机号或邮箱，这两个最容易填错。勾上”记住用户名和密码”，省得每次重输。表单里还有”L2TP 密钥””IPSec 标识符”两项，显示”未使用”，不用管。填完点右上角”保存”，有的机型显示”完成”。
 
@@ -35,7 +35,7 @@ canonical: https://www.59pk.net/342.html
 
 回 VPN 列表，找到刚建好的配置，打开开关，等显示”已连接”，IP 就换好了。
 
-![安卓手机 VPN 列表：打开刚建好的配置的开关，等显示"已连接"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132416805.webp/59pk)
+![安卓手机 VPN 列表：打开刚建好的配置的开关，等显示"已连接"](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119132416805.webp/59pk?v=2)
 
 显示”已连接”不等于换好了。打开浏览器进[IP 检测工具](https://www.59pk.net/ipcheck)，看出口 IP 是不是已经变成线路的 IP，地区对不对得上，这一步才算验过。
 

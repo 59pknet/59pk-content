@@ -10,7 +10,7 @@ canonical: https://www.59pk.net/284.html
 
 很多人以为只要能拿到代理 IP，就能提高采集效率。其实账不是这么算的，免费代理背后的风险和合规隐患，才是真正要付的代价。
 
-![免费代理：看着满满一桶，漏掉大半](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119095148157.webp/59pk)
+![免费代理：看着满满一桶，漏掉大半](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119095148157.webp/59pk?v=2)
 
 ## 四个坑，不安全、活不久、跑得慢、功能少
 

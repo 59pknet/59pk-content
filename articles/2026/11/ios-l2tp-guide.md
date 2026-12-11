@@ -16,17 +16,17 @@ iPhone 换 IP 不一定非要装个 App。iOS 自带 VPN 功能，配一条 L2TP
 
 有的教程只写”设置 → VPN”，那是简化写法，iPhone 上并没有一级”VPN”入口，真实路径就是上面这一串。截图里这一页就是”VPN与设备管理”，下面”VPN”那一行现在显示”未连接”。
 
-![VPN与设备管理页：VPN 一行显示未连接，红色箭头指向它](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144507459.webp/59pk)
+![VPN与设备管理页：VPN 一行显示未连接，红色箭头指向它](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144507459.webp/59pk?v=2)
 
 ## 新配置默认是 IKEv2，先改成 L2TP
 
 进 VPN 页之后，点”添加VPN配置…”。
 
-![VPN 页：添加VPN配置入口](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144514151.webp/59pk)
+![VPN 页：添加VPN配置入口](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144514151.webp/59pk?v=2)
 
 新配置默认的类型是 IKEv2，别直接填，先点”类型”把它改成 L2TP。类型列表里有三个：IKEv2、IPsec、L2TP，选 L2TP。
 
-![类型选择页：IKEv2、IPsec、L2TP 三个选项，L2TP 已打勾](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144519118.webp/59pk)
+![类型选择页：IKEv2、IPsec、L2TP 三个选项，L2TP 已打勾](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144519118.webp/59pk?v=2)
 
 ## 真正要填的是服务器、账户、密码、密钥这四项
 
@@ -34,7 +34,7 @@ iPhone 换 IP 不一定非要装个 App。iOS 自带 VPN 功能，配一条 L2TP
 
 “描述”那一项可以自己起名字，比如填个”123″就行，只是个备注，不影响连接。RSA SecurID 不用开。底下的”发送所有流量”要保持开启，开着它流量才会走这条 VPN。最底下的”代理”那一档保持”关闭”，这里不用动。
 
-![L2TP 配置表单：类型 L2TP，描述 123，服务器和账户两栏已清空，RSA SecurID 关闭，发送所有流量开启，代理关闭](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144525425.webp/59pk)
+![L2TP 配置表单：类型 L2TP，描述 123，服务器和账户两栏已清空，RSA SecurID 关闭，发送所有流量开启，代理关闭](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144525425.webp/59pk?v=2)
 
 填的时候注意两点。第一，服务器那一栏填平台给的地址，可以是 IP，也可以是域名，按后台给的原样填，不要自己加端口。第二，密钥区分大小写，复制的时候别带上前后空格，粘贴完看一眼首尾有没有多余的空白。
 
@@ -42,11 +42,11 @@ iPhone 换 IP 不一定非要装个 App。iOS 自带 VPN 功能，配一条 L2TP
 
 四项填完点右上角”完成”，配置就存下来了，回到 VPN 列表能看到它。
 
-![已保存的配置：类型 L2TP，服务器和账户两栏已清空，下方有删除 VPN 按钮](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144530951.webp/59pk)
+![已保存的配置：类型 L2TP，服务器和账户两栏已清空，下方有删除 VPN 按钮](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144530951.webp/59pk?v=2)
 
 打开配置后面的开关，等状态变成”正在连接…”再变成已连接，配置前面出现勾，VPN 就通了。
 
-![VPN 列表：状态正在连接，开关已打开，配置 123 已打勾](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144538615.webp/59pk)
+![VPN 列表：状态正在连接，开关已打开，配置 123 已打勾](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119144538615.webp/59pk?v=2)
 
 连上之后别只看图标，打开浏览器拿[IP 检测工具](https://www.59pk.net/ipcheck)验一次出口 IP，变了才是真换了。
 

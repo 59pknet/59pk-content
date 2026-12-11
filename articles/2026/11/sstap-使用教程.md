@@ -14,7 +14,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 先说清楚三点：第一，SSTap 只支持 Windows，没有 macOS 和手机版；第二，SSTap 本身不带任何线路，线路要另外通过正规渠道获取，本文只讲怎么把线路配进去，不提供线路；第三，SSTap 已经停止开发，最后一个正式版是 1.1.0.1（2017 年 11 月），原官网 sockscap64.com 目前已无法访问，安装包只能从可信的镜像渠道获取，下载后先杀毒，警惕捆绑改包。
 
-![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112248738-819x1024.webp/59pk)
+![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112248738-819x1024.webp/59pk?v=2)
 
 ## 准备工作
 
@@ -40,7 +40,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 第一次打开，看到的是这样的主界面：
 
-![图片[2]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112318807.png/59pk)
+![图片[2]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112318807.png/59pk?v=2)
 
 主界面上一共就几个东西，认一遍：
 
@@ -54,7 +54,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 1. 点“代理”下拉框旁边的 **+** 号，弹出菜单：
 
-![图片[3]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112340220.png/59pk)
+![图片[3]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112340220.png/59pk?v=2)
 
 2. 选第一项“添加 HTTP/SOCKS4/SOCKS5 代理…”，打开添加窗口。
 3. 按下面这样填（以 SOCKS5 为例）：
@@ -64,7 +64,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
    - 账号、密码：有就填，没有就留空。
 4. 点“测试”，SSTap 会跑一轮检测，弹出测试日志：
 
-![图片[4]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112409913.png/59pk)
+![图片[4]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117112409913.png/59pk?v=2)
 
 测试日志里要看到两行绿色的 **Passed!** 才算通过：
 
@@ -80,7 +80,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 模式决定哪些流量走代理、哪些直连，选错了会出现“连上了但游戏还是卡”“国内网站也变慢”这类问题。三种最常用的模式：
 
-![图片[5]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117142318543.webp/59pk)
+![图片[5]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117142318543.webp/59pk?v=2)
 
 
 | 模式 | 国内网站 / 国内游戏 | 国外网站 / 国外游戏 | 适合谁 |
@@ -97,7 +97,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 除了这三个内置模式，下拉框里还会看到一串游戏名字（PUBG、CS:GO、守望先锋、GTA V 等），那是针对单个游戏的规则模式：只把这个游戏的流量走代理，其他程序全部直连。想只加速某一个游戏、其余程序不受影响时再用，见进阶第 2 节。
 
-![图片[6]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117141831928.png/59pk)
+![图片[6]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117141831928.png/59pk?v=2)
 
 ## 第 5 步：连接并核对
 
@@ -113,7 +113,7 @@ SSTap（SOCKSTap）是一款免费的 Windows 代理工具。它在系统里装�
 
 平时不用动 DNS。只有连上之后出现“网页打不开”“域名解析很慢”“游戏能进但商店加载不出来”时，再改：
 
-![图片[7]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117142358407.webp/59pk)
+![图片[7]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261117142358407.webp/59pk?v=2)
 
 1. 点主界面右下角的齿轮图标，进“设置…”。
 2. 找到“预选 DNS”，选“自定义”，首选 DNS 填 `1.1.1.1`，备用 DNS 填 `1.0.0.1`。

@@ -20,17 +20,17 @@ canonical: https://www.59pk.net/242.html
 
 装好打开 Proxifier，点菜单栏的“配置文件”，再点“代理服务器”。
 
-![点“配置文件”菜单，打开“代理服务器”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144430171.webp/59pk)
+![点“配置文件”菜单，打开“代理服务器”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144430171.webp/59pk?v=2)
 
 在弹出的对话框里点“添加”，填地址和端口，再选协议：SOCKS 5 还是 HTTPS，看你的代理服务支持哪一种，也看业务要求。需要账号密码认证的，把“认证”下的“启用”勾上，填好用户名和密码。填完点“确定”。
 
-![“代理服务器”对话框，点“添加”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144437882.webp/59pk)
-![填代理地址、端口、协议和认证信息](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144445414.webp/59pk)
+![“代理服务器”对话框，点“添加”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144437882.webp/59pk?v=2)
+![填代理地址、端口、协议和认证信息](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144445414.webp/59pk?v=2)
 
 加完先别急着用，选中刚加好的这条代理，点“检查”。弹出的“代理检查器”里点“开始测试”，会一行一行显示测试信息。绿色代表测试通过，红色代表没通过：先对一下端口和协议是不是跟代理服务给的一致，认证的账号密码有没有填错，白名单方式的有没有把本机出口 IP 加进白名单。
 
-![选中刚加好的代理，点“检查”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144449354.webp/59pk)
-![“代理检查器”测试通过](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144455249.webp/59pk)
+![选中刚加好的代理，点“检查”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144449354.webp/59pk?v=2)
+![“代理检查器”测试通过](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144455249.webp/59pk?v=2)
 
 测试通过之后，[去查一下出口 IP](https://www.59pk.net/ipcheck)，确认流量确实走了代理，再往下配规则。
 
@@ -38,23 +38,23 @@ canonical: https://www.59pk.net/242.html
 
 代理加好了还不等于生效，Proxifier 靠规则决定每条连接的去向。点“配置文件”→“代理规则”，打开规则对话框。
 
-![点“配置文件”菜单，打开“代理规则”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144504635.webp/59pk)
+![点“配置文件”菜单，打开“代理规则”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144504635.webp/59pk?v=2)
 
 想让所有程序都走代理，就把 Default 这一行的“动作”改成你刚加好的代理。这一改就是全局代理：电脑上所有出站连接都走这条代理。
 
-![把 Default 的动作改成代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144511469.webp/59pk)
+![把 Default 的动作改成代理](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144511469.webp/59pk?v=2)
 
 只想让某一个程序走代理，其他程序照常直连，就点“添加”新建一条规则。
 
-![点“添加”，新建一条规则](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144515183.webp/59pk)
+![点“添加”，新建一条规则](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144515183.webp/59pk?v=2)
 
 名字随便取，比如“远程桌面”；点“浏览”，找到那个程序，或者填它在任务管理器里的进程名；目标主机和目标端口保持默认；动作选你配好的代理，点“确定”。
 
-![新建规则：填名字、选程序、选动作](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144527930.webp/59pk)
+![新建规则：填名字、选程序、选动作](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144527930.webp/59pk?v=2)
 
 如果只想代理这一个程序，记得把 localhost 和 Default 这两行留在 Direct 上，不要改。规则是从上往下匹配的，第一条命中的先生效，所以特定程序的规则要放在 Default 上面。
 
-![新建的规则出现在规则列表里](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144534602.webp/59pk)
+![新建的规则出现在规则列表里](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118144534602.webp/59pk?v=2)
 
 这一步的思路和[有米网游加速器](https://www.59pk.net/196.html)是一个路子：按进程走代理，一个进程一条线。只不过有米是进程代理工具，Proxifier 是在系统层面接管流量，[SSTap](https://www.59pk.net/183.html) 也是装在电脑上走代理的客户端，三者的形态不同，解决的问题有重叠。[模拟器多开、一个窗口一个 IP 的场景](https://www.59pk.net/135.html)，同样可以用“指定进程”这条规则去配。
 

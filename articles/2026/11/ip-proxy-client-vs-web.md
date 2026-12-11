@@ -14,7 +14,7 @@ canonical: https://www.59pk.net/236.html
 
 两种形态没有绝对的好坏，适配的场景不太一样。
 
-![客户端 vs 网页端](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118102518529.webp/59pk)
+![客户端 vs 网页端](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118102518529.webp/59pk?v=2)
 
 ## 客户端：顺手，但有代价
 

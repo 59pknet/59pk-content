@@ -28,7 +28,7 @@ curl -x http://代理IP:端口 http://httpbin.org/ip --max-time 5
 
 ## 量大就别手动测了，写个脚本一次跑完
 
-![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118091848343.webp/59pk)
+![图片[1]-天天向上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261118091848343.webp/59pk?v=2)
 
 手里几条代理，curl 一条条探没问题；几百上千条还手动测，测到天黑也测不完。写个 Python 脚本，让它并发跑，跑完按延迟排个序：
 

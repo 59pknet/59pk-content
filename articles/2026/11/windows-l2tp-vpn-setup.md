@@ -8,7 +8,7 @@ canonical: https://www.59pk.net/290.html
 
 L2TP 是第二层隧道协议（Layer 2 Tunneling Protocol），它自己不加密，真正加密的是外面那层 IPsec，所以完整的名字叫 L2TP/IPsec。Windows 10 和 11 自带客户端，不用装任何软件，在设置里填几个参数就能连。
 
-![你的电脑 → L2TP 隧道（IPsec 加密）→ VPN 服务器 → 目标网站](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119101352745.webp/59pk)
+![你的电脑 → L2TP 隧道（IPsec 加密）→ VPN 服务器 → 目标网站](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119101352745.webp/59pk?v=2)
 
 ## 先备齐三样东西，缺一样都连不上
 
@@ -18,16 +18,16 @@ L2TP 是第二层隧道协议（Layer 2 Tunneling Protocol），它自己不加�
 
 ## Windows 11 六步加好连接，系统自带就能连
 
-![六步加好 L2TP 连接](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119101359929.webp/59pk)
-![设置 → 网络和 Internet → VPN 页面，点右上角“添加 VPN”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119102618804.webp/59pk)
+![六步加好 L2TP 连接](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119101359929.webp/59pk?v=2)
+![设置 → 网络和 Internet → VPN 页面，点右上角“添加 VPN”](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119102618804.webp/59pk?v=2)
 
 按 Win+I 打开”设置”，点”网络和 Internet”，再点”VPN”，就到了这个页面，右上角点”添加 VPN”。
 
-![“添加 VPN 连接”表单：VPN 提供商、连接名称、服务器地址、VPN 类型、登录信息](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119103207367.webp/59pk)
+![“添加 VPN 连接”表单：VPN 提供商、连接名称、服务器地址、VPN 类型、登录信息](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119103207367.webp/59pk?v=2)
 
 “VPN 提供商”选”Windows (内置）”，”连接名称”随便起一个，比如”公司 VPN”；”服务器名称或地址”填服务商或管理员给的地址；”VPN 类型”选”使用预共享密钥的 L2TP/IPsec”，在”预共享密钥”里填密钥；”登录信息类型”选”用户名和密码”，填用户名和密码，勾上”记住我的登录信息”，点”保存”。截图里的服务器地址和用户名是示例，按你自己的填。。
 
-![保存好的连接出现在列表里，点“连接”就能连上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119102632892.webp/59pk)
+![保存好的连接出现在列表里，点“连接”就能连上](https://oss.file.59pk.net/wp-content/uploads/2026/11/20261119102632892.webp/59pk?v=2)
 
 回到 VPN 页面，刚建好的连接出现在列表里，点”连接”，就连上了。
 
