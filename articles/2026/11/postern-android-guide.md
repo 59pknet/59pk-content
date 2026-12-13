@@ -2,7 +2,7 @@
 title: "Postern 安卓使用教程"
 description: "安卓上想让流量走代理，装个客户端是常事。不过 Postern 有个和别家不一样的地方：代理加好了，还得改一条规 […]"
 date: 2026-11-20
-tags: [Postern, SOCKS5, 全局代理, 安卓, 新手教程]
+tags: []
 canonical: https://www.59pk.net/333.html
 ---
 

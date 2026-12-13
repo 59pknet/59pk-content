@@ -2,7 +2,7 @@
 title: "安卓手机 L2TP 直连教程"
 description: "安卓手机换 IP，不一定非得装个 App。系统自带的 VPN 就支持 L2TP/IPSec PSK 协议，填好 […]"
 date: 2026-11-20
-tags: [L2TP, VPN, 安卓, 手机改IP, 新手教程]
+tags: []
 canonical: https://www.59pk.net/342.html
 ---
 

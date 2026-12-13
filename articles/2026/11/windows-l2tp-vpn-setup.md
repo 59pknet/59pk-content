@@ -2,7 +2,7 @@
 title: "Windows 电脑 L2TP VPN 设置"
 description: "L2TP 是第二层隧道协议（Layer 2 Tunneling Protocol），它自己不加密，真正加密的是 […]"
 date: 2026-11-19
-tags: [IPsec, L2TP, VPN, Windows, 新手教程]
+tags: []
 canonical: https://www.59pk.net/290.html
 ---
 

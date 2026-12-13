@@ -2,7 +2,7 @@
 title: "SSTap 使用教程"
 description: "本文用四步讲清 SSTap 的完整用法：下载安装、添加 SOCKS5 代理、选代理模式、点连接并核对，再讲设置 […]"
 date: 2026-11-17
-tags: [SOCKS5代理, SSTap, 代理IP, 游戏加速, 新手教程]
+tags: []
 canonical: https://www.59pk.net/183.html
 ---
 

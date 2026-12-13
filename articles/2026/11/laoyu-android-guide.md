@@ -2,7 +2,7 @@
 title: "老鱼加速器安卓版使用教程"
 description: "不少人第一次在手机上用代理，会遇到同一个问题：安卓系统的设置里翻了一圈，找不到填 SOCKS5 地址、端口、账 […]"
 date: 2026-11-20
-tags: [SOCKS5, 安卓, 手机改IP, 老鱼加速器, 新手教程]
+tags: []
 canonical: https://www.59pk.net/317.html
 ---
 
@@ -20,7 +20,7 @@ canonical: https://www.59pk.net/317.html
 
 ## 二、官网下载 APK，安装时开一次未知来源权限
 
-到[老鱼官网](https://www.59pk.net/?golink=aHR0cHM6Ly9sYW95dXguY29tLw%3D%3D&nonce=3a37f2a4c86a7c0355d2ecbea6d7d41665bcffbb171a6682b61605a9e07ad4d4|1797094521)下载安卓安装包，下到手机上打开。安卓默认不允许安装应用商店之外的包，安装时会提示你去开”安装未知应用”的权限。建议给浏览器或者文件管理器开一次，装完可以再关掉。
+到[老鱼官网](https://www.59pk.net/?golink=aHR0cHM6Ly9sYW95dXguY29tLw%3D%3D&nonce=8ad8ec9b2fa4e5a09ddb038f19b43b1665f7a84f878c2b90dffef64b347b5445|1797181102)下载安卓安装包，下到手机上打开。安卓默认不允许安装应用商店之外的包，安装时会提示你去开”安装未知应用”的权限。建议给浏览器或者文件管理器开一次，装完可以再关掉。
 
 ## 三、把四段线路信息填进表单
 
