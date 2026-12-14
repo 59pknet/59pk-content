@@ -2,7 +2,7 @@
 title: "Shadowrocket iOS 使用教程"
 description: "Shadowrocket，大家叫它小火箭，是 iPhone、iPad 上常用的代理客户端。这篇只讲操作：加节点 […]"
 date: 2026-11-20
-tags: []
+tags: [iOS, Shadowrocket, SOCKS5, 苹果, 新手教程]
 canonical: https://www.59pk.net/366.html
 ---
 

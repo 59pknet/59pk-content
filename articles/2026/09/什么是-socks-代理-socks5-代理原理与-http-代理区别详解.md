@@ -2,7 +2,7 @@
 title: "什么是 SOCKS 代理？SOCKS5 代理原理与 HTTP 代理区别详解"
 description: "SOCKS 代理是工作在会话层的通用代理协议，只转发原始数据包、不解析应用层内容，SOCKS5 在 SOCKS […]"
 date: 2026-09-29
-tags: []
+tags: [新手教程]
 canonical: https://www.59pk.net/35.html
 ---
 
@@ -120,7 +120,7 @@ SOCKS 代理本身只是网络中转技术，**使用行为必须遵守《网络
 
 [什么是 L2TP 代理？一篇讲透原理、优缺点与适用场景](https://www.59pk.net/62.html)
 
-[![代理IP评测的头像-天天向上](https://www.59pk.net/wp-content/themes/zibll/img/avatar-default.png)](https://www.59pk.net/author/1)26天前
+[![代理IP评测的头像-天天向上](https://www.59pk.net/wp-content/themes/zibll/img/avatar-default.png)](https://www.59pk.net/author/1)27天前
 
 [0](https://www.59pk.net/62.html#respond "去评论")808
 

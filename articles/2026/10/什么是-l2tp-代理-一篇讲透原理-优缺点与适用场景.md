@@ -2,7 +2,7 @@
 title: "什么是 L2TP 代理？一篇讲透原理、优缺点与适用场景"
 description: "L2TP代理是通过 L2TP 隧道协议建立加密通道、从而更换出口 IP 的服务，需搭配 IPsec 加密使用， […]"
 date: 2026-10-29
-tags: []
+tags: [L2TP, 代理IP, 新手教程]
 canonical: https://www.59pk.net/62.html
 ---
 

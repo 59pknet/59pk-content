@@ -2,7 +2,7 @@
 title: "免费代理 IP 提取"
 description: "做数据采集要用到爬虫，为了爬得稳、不被限制访问、不掉频率，得用代理 IP。有些人为了省点钱，就去找各类在线代理 […]"
 date: 2026-11-19
-tags: []
+tags: [Python, 代理IP, 免费代理, 爬虫, 新手教程]
 canonical: https://www.59pk.net/284.html
 ---
 

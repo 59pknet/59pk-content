@@ -2,7 +2,7 @@
 title: "NekoBox 安卓使用教程"
 description: "手里有一条 SOCKS5 线路，或者一个订阅链接，想让安卓手机上的应用走它。浏览器走代理容易，手机上那些没有代 […]"
 date: 2026-11-19
-tags: []
+tags: [NekoBox, SOCKS5, 代理IP, 安卓, 新手教程]
 canonical: https://www.59pk.net/310.html
 ---
 

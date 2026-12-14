@@ -2,7 +2,7 @@
 title: "代理 IP 是怎么做出来的？"
 description: "不少人用过代理 IP，心里一直有个印象：这东西是软件凭空变出来的虚拟地址。 不是。IP 地址由运营商统一分配， […]"
 date: 2026-11-19
-tags: []
+tags: [IP原理, 代理IP, 动态IP, 静态IP, 新手教程]
 canonical: https://www.59pk.net/273.html
 ---
 

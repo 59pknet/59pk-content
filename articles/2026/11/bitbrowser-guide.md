@@ -2,7 +2,7 @@
 title: "比特浏览器代理 IP 设置教程"
 description: "比特浏览器不是普通浏览器，它是给多账号准备的指纹浏览器。普通浏览器配代理是整个浏览器换一个出口，比特是每个窗口 […]"
 date: 2026-11-19
-tags: []
+tags: [SOCKS5, 代理IP, 指纹浏览器, 比特浏览器, 新手教程]
 canonical: https://www.59pk.net/401.html
 ---
 
