@@ -20,7 +20,7 @@ canonical: https://www.59pk.net/317.html
 
 ## 二、官网下载 APK，安装时开一次未知来源权限
 
-到[老鱼官网](https://www.59pk.net/?golink=aHR0cHM6Ly9sYW95dXguY29tLw%3D%3D&nonce=1fd728090e5eadd44b1cf06fbb92381c542e7455c96c4c5cdaa06451a066b62e|1797784191)下载安卓安装包，下到手机上打开。安卓默认不允许安装应用商店之外的包，安装时会提示你去开”安装未知应用”的权限。建议给浏览器或者文件管理器开一次，装完可以再关掉。
+到[老鱼官网](https://www.59pk.net/?golink=aHR0cHM6Ly9sYW95dXguY29tLw%3D%3D&nonce=5e35fbbb9b77d88d9d1be17300f4f7ce75e254f7e3be397c3a56a98037df24eb|1797871310)下载安卓安装包，下到手机上打开。安卓默认不允许安装应用商店之外的包，安装时会提示你去开”安装未知应用”的权限。建议给浏览器或者文件管理器开一次，装完可以再关掉。
 
 ## 三、把四段线路信息填进表单
 
