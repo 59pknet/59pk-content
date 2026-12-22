@@ -2,7 +2,7 @@
 title: "没有代理设置的程序，也能走代理：Proxifier 使用教程"
 description: "有些程序根本没有代理设置这一项：邮件客户端、数据库工具、某些游戏和行业软件，打开设置翻到底也找不到代理那一栏。 […]"
 date: 2026-11-18
-tags: [Proxifier, SOCKS5, 代理IP, 进程代理, 新手教程]
+tags: [新手教程]
 canonical: https://www.59pk.net/242.html
 ---
 

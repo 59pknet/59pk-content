@@ -2,7 +2,7 @@
 title: "Mac 电脑代理 IP 设置教程"
 description: "Mac 上配代理不用装软件，系统自带的功能就够了，几分钟的事。先说清楚三件事。第一，Mac 走的是系统代理设置 […]"
 date: 2026-11-24
-tags: [Mac, SOCKS5, 代理IP, 苹果, 新手教程]
+tags: [新手教程]
 canonical: https://www.59pk.net/394.html
 ---
 

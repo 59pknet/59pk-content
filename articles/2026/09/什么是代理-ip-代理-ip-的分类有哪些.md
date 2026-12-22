@@ -2,7 +2,7 @@
 title: "什么是代理 IP？代理 IP 的分类有哪些？"
 description: "IP 地址是互联网里每一台联网设备的唯一身份标识，就相当于设备在网络世界的 “门牌号”，网站、服务器通过 IP […]"
 date: 2026-09-24
-tags: [代理 IP, 代理 IP 是什么, 新手教程]
+tags: [新手教程]
 canonical: https://www.59pk.net/23.html
 ---
 

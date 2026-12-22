@@ -2,7 +2,7 @@
 title: "静态 IP 别急着设，先分清你要固定的是哪一个"
 description: "很多人一上来就问静态 IP 怎么设。其实第一步不是填数字，是先分清你要固定的是哪一个。静态 IP 有两种：局域 […]"
 date: 2026-11-18
-tags: [DNS, 局域网, 路由器, 静态IP, 新手教程]
+tags: [新手教程]
 canonical: https://www.59pk.net/229.html
 ---
 

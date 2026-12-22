@@ -2,7 +2,7 @@
 title: "代理 IP 到手先测一测：能连上，不等于能放心用"
 description: "刚到手一批代理 IP，别急着往模拟器里填。先花几分钟测一测——能连上和能放心用，是两回事。连不上，任务跑不起来 […]"
 date: 2026-11-18
-tags: [IP检测, Python, SOCKS5, 代理IP, 新手教程]
+tags: [新手教程]
 canonical: https://www.59pk.net/225.html
 ---
 
