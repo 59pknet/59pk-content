@@ -2,7 +2,7 @@
 title: "Kitsunebi 安卓使用教程"
 description: "想在安卓手机上走一条 SOCKS5 线路，不少人第一反应是找客户端。Kitsunebi 就是其中一个，它是安卓 […]"
 date: 2026-11-20
-tags: [新手教程]
+tags: [Kitsunebi, SOCKS5, V2Ray, 安卓, 新手教程]
 canonical: https://www.59pk.net/325.html
 ---
 

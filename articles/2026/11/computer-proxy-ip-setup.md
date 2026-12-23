@@ -2,7 +2,7 @@
 title: "电脑代理 IP 怎么设置？"
 description: "拿到代理 IP 的参数，很多人卡在配置这一步。设完上不了网，或者只有浏览器生效了，业务程序还是走直连。问题往往 […]"
 date: 2026-11-19
-tags: [新手教程]
+tags: [macOS, Windows, 代理IP, 电脑代理, 新手教程]
 canonical: https://www.59pk.net/279.html
 ---
 

@@ -2,7 +2,7 @@
 title: "苹果手机 L2TP 直连教程"
 description: "iPhone 换 IP 不一定非要装个 App。iOS 自带 VPN 功能，配一条 L2TP 线路就能直连，全 […]"
 date: 2026-11-24
-tags: [新手教程]
+tags: [iOS, L2TP, 手机改IP, 苹果, 新手教程]
 canonical: https://www.59pk.net/385.html
 ---
 

@@ -2,7 +2,7 @@
 title: "游戏搬砖 IP 多少钱？"
 description: "不少人第一批 IP 就奔着最便宜的去，0.1 元一小时，包月 30 块不限量，听着像白捡。挂上去没几天，账号成 […]"
 date: 2026-11-19
-tags: [新手教程]
+tags: [SOCKS5, 代理IP, 游戏搬砖, 静态住宅IP, 新手教程]
 canonical: https://www.59pk.net/268.html
 ---
 

@@ -2,7 +2,7 @@
 title: "HTTP代理请求超时排查指南：原因分析、连接池优化与重试策略详解"
 description: "HTTP 代理超时不一定是网络慢，多数时候是某一层先出了问题：先分清是客户端、代理节点还是目标服务器，再决定是 […]"
 date: 2026-11-03
-tags: [新手教程]
+tags: [HTTP代理, Python爬虫, 代理IP, 请求超时, 连接池, 新手教程]
 canonical: https://www.59pk.net/91.html
 ---
 
